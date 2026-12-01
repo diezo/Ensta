@@ -15,6 +15,26 @@ Both **authenticated** and **anonymous** requests are supported.
 I'm available for freelance work in Python development with a focus on Instagram automation. If you have a project that requires expertise in automating tasks on Instagram, feel free to contact me at **sonniiii@outlook.com** or message me on discord [**@gitdiezo**](https://discordapp.com/users/1183040947035062382). -->
 
 
+<table>
+  <tr>
+    <td align="center" width="300">
+      <a href="https://getsocialapi.com/?utm_source=github&utm_medium=readme&utm_campaign=ensta">
+        <img src="https://getsocialapi.com/getsocialapi-logo-full.png" alt="GetSocialAPI" width="260"/>
+      </a>
+    </td>
+    <td width="600">
+      <b>Instagram data over REST, without logging in.</b><br>
+      No accounts, cookies or sessions. 100 free calls, no card.
+      <br><br>
+      <a href="https://getsocialapi.com/?utm_source=github&utm_medium=readme&utm_campaign=ensta">
+        <img src="https://img.shields.io/badge/Get%20100%20free%20calls-→-2ea44f?style=for-the-badge" alt="Get 100 free calls"/>
+      </a>
+      <br>
+      <sub>Sponsored. Ensta is not affiliated with GetSocialAPI.</sub>
+    </td>
+  </tr>
+</table>
+
 ## Installation
 Read the [**pre-requisites**](https://github.com/diezo/Ensta/wiki/Pre%E2%80%90requisites) here.
 
