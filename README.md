@@ -19,7 +19,11 @@ I'm available for freelance work in Python development with a focus on Instagram
   <tr>
     <td align="center" width="300">
       <a href="https://getsocialapi.com/?utm_source=github&utm_medium=readme&utm_campaign=ensta">
-        <img src="https://getsocialapi.com/getsocialapi-logo-full.png" alt="GetSocialAPI" width="260"/>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://getsocialapi.com/getsocialapi-logo-full-white.png">
+          <source media="(prefers-color-scheme: light)" srcset="https://getsocialapi.com/getsocialapi-logo-full.png">
+          <img src="https://getsocialapi.com/getsocialapi-logo-full.png" alt="GetSocialAPI" width="260"/>
+        </picture>
       </a>
     </td>
     <td width="600">
